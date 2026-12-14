@@ -72,8 +72,9 @@ The US Centers for Disease Control and Prevention (CDC) provides a suite of publ
 
 Everything profiled for CDC is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cdc-gov/](https://apis.io/providers/cdc-gov/)** — or go straight to one of the APIs or properties below.
 
-### APIs (16)
+### APIs (17)
 
+- [DIBBs eCR Refiner API](https://apis.io/apis/cdc-gov/dibbs-ecr-refiner/) — API for the DIBBs eCR Refiner tool providing user and configuration management.
 - [CDC WONDER API](https://apis.io/apis/cdc-gov/cdc-wonder-api/) — The CDC WONDER (Wide-ranging Online Data for Epidemiologic Research) API enables automated data queries in XML format over HTTP. Supports access to online…
 - [CDC Environmental Public Health Tracking Network API](https://apis.io/apis/cdc-gov/cdc-environmental-public-health-tracking-network-api/) — Allows querying of data from the CDC National Environmental Public Health Tracking Network. Returns JSON-formatted responses covering environmental health…
 - [CDC Content Syndication API](https://apis.io/apis/cdc-gov/cdc-content-syndication-api/) — Enables CDC to offer web content to other sites and applications. Provides structured access to CDC health content including articles, health topics, media,…
@@ -101,6 +102,35 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Cdc Agentic Access](https://apis.io/agentic-access/cdc-gov/cdc-agentic-access/)
 
+#### JSON Schema (18)
+
+The data models the API reads and writes.
+
+- [Body_discoverConfigurations](https://apis.io/schemas/cdc-gov/cdc-gov-body-discover-configurations/)
+- [Body_uploadEcr](https://apis.io/schemas/cdc-gov/cdc-gov-body-upload-ecr/)
+- [CodeSystemsReponse](https://apis.io/schemas/cdc-gov/cdc-gov-code-systems-reponse/)
+- [ConfigurationCustomCodeResponse](https://apis.io/schemas/cdc-gov/cdc-gov-configuration-custom-code-response/)
+- [CustomCodeUploadEventResponse](https://apis.io/schemas/cdc-gov/cdc-gov-custom-code-upload-event-response/)
+- [DiscoveredConfigurationsResponse](https://apis.io/schemas/cdc-gov/cdc-gov-discovered-configurations-response/)
+- [EventsResponse](https://apis.io/schemas/cdc-gov/cdc-gov-events-response/)
+- [GetConditionResponse](https://apis.io/schemas/cdc-gov/cdc-gov-get-condition-response/)
+- [GetConditionsResponse](https://apis.io/schemas/cdc-gov/cdc-gov-get-conditions-response/)
+- [GetConfigurationResponse](https://apis.io/schemas/cdc-gov/cdc-gov-get-configuration-response/)
+- [ReleasesResponse](https://apis.io/schemas/cdc-gov/cdc-gov-releases-response/)
+- [SectionUpdateInput](https://apis.io/schemas/cdc-gov/cdc-gov-section-update-input/)
+- [SimulatorUploadResponse](https://apis.io/schemas/cdc-gov/cdc-gov-simulator-upload-response/)
+- [UpdateCustomCodeInput](https://apis.io/schemas/cdc-gov/cdc-gov-update-custom-code-input/)
+- [UpdateUserNotificationsRequest](https://apis.io/schemas/cdc-gov/cdc-gov-update-user-notifications-request/)
+- [UploadCustomCodesPreviewResponse](https://apis.io/schemas/cdc-gov/cdc-gov-upload-custom-codes-preview-response/)
+- [UploadCustomCodesResponse](https://apis.io/schemas/cdc-gov/cdc-gov-upload-custom-codes-response/)
+- [UserResponse](https://apis.io/schemas/cdc-gov/cdc-gov-user-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cdc Gov Context](https://apis.io/jsonld/cdc-gov/cdc-gov-context/)
+
 #### Collections (10)
 
 Postman and Open Collection request collections.
@@ -116,11 +146,19 @@ Postman and Open Collection request collections.
 - [DIBBs eCR Refiner app-notifications simulator API](https://apis.io/collections/cdc-gov/open-cdc-simulator-api/)
 - [DIBBs eCR Refiner app-notifications user API](https://apis.io/collections/cdc-gov/open-cdc-user-api/)
 
-#### Security (1)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CDC API Rules](https://apis.io/rules/cdc-gov/cdc-gov-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Cdc Domain Security](https://apis.io/security/cdc-gov/cdc-domain-security/)
+- [CDC Authentication](https://apis.io/security/cdc-gov/cdc-gov-authentication/)
+- [CDC Domain Security](https://apis.io/security/cdc-gov/cdc-gov-domain-security/)
 
 #### Plans and pricing (1)
 
@@ -146,24 +184,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.cdc.gov/)
 - [Documentation](https://tools.cdc.gov/api/docs/info.aspx)
+- [Getting started](https://dev.socrata.com/blog/2014/10/08/webinar-wrap-getting-started-civic-application-development.html)
 - [API reference](https://wonder.cdc.gov/wonder/help/wonder-api.html)
 - [Terms of service](https://www.cdc.gov/other/policies.html)
 - [Privacy policy](https://www.cdc.gov/other/privacy.html)
+- [Status](https://status.socrata.com)
 
 ## API Evangelist rating
 
-**Kin Score 31.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 44.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Contract quality | 48.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 26.3 |
+| Access clarity | 25.5 |
 
-**Agent readiness 26.2** — agent-aware
+**Agent readiness 26.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -186,8 +226,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Government & Public Sector
+**Regulatory alignment 13.7** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cdc-gov/](https://apis.io/providers/cdc-gov/).
 
